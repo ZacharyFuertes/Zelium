@@ -1,0 +1,647 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :domain:checkKotlinGradlePluginConfigurationErrors
+> Task :domain:compileKotlin UP-TO-DATE
+> Task :domain:compileJava NO-SOURCE
+> Task :domain:processResources NO-SOURCE
+> Task :domain:classes UP-TO-DATE
+> Task :domain:jar UP-TO-DATE
+> Task :app:checkKotlinGradlePluginConfigurationErrors
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :data:preBuild UP-TO-DATE
+> Task :data:preDebugBuild UP-TO-DATE
+> Task :data:writeDebugAarMetadata UP-TO-DATE
+> Task :core:common:preBuild UP-TO-DATE
+> Task :core:common:preDebugBuild UP-TO-DATE
+> Task :core:common:writeDebugAarMetadata UP-TO-DATE
+> Task :core:di:preBuild UP-TO-DATE
+> Task :core:di:preDebugBuild UP-TO-DATE
+> Task :core:di:writeDebugAarMetadata UP-TO-DATE
+> Task :core:theme:preBuild UP-TO-DATE
+> Task :core:theme:preDebugBuild UP-TO-DATE
+> Task :core:theme:writeDebugAarMetadata UP-TO-DATE
+> Task :core:ui:preBuild UP-TO-DATE
+> Task :core:ui:preDebugBuild UP-TO-DATE
+> Task :core:ui:writeDebugAarMetadata UP-TO-DATE
+> Task :data:local:preBuild UP-TO-DATE
+> Task :data:local:preDebugBuild UP-TO-DATE
+> Task :data:local:writeDebugAarMetadata UP-TO-DATE
+> Task :data:repository:preBuild UP-TO-DATE
+> Task :data:repository:preDebugBuild UP-TO-DATE
+> Task :data:repository:writeDebugAarMetadata UP-TO-DATE
+> Task :feature:ai:preBuild UP-TO-DATE
+> Task :feature:ai:preDebugBuild UP-TO-DATE
+> Task :feature:ai:writeDebugAarMetadata UP-TO-DATE
+> Task :feature:drawing:preBuild UP-TO-DATE
+> Task :feature:drawing:preDebugBuild UP-TO-DATE
+> Task :feature:drawing:writeDebugAarMetadata UP-TO-DATE
+> Task :feature:editor:preBuild UP-TO-DATE
+> Task :feature:editor:preDebugBuild UP-TO-DATE
+> Task :feature:editor:writeDebugAarMetadata UP-TO-DATE
+> Task :feature:export:preBuild UP-TO-DATE
+> Task :feature:export:preDebugBuild UP-TO-DATE
+> Task :feature:export:writeDebugAarMetadata UP-TO-DATE
+> Task :feature:home:preBuild UP-TO-DATE
+> Task :feature:home:preDebugBuild UP-TO-DATE
+> Task :feature:home:writeDebugAarMetadata UP-TO-DATE
+> Task :feature:sync:preBuild UP-TO-DATE
+> Task :feature:sync:preDebugBuild UP-TO-DATE
+> Task :feature:sync:writeDebugAarMetadata UP-TO-DATE
+> Task :feature:voice:preBuild UP-TO-DATE
+> Task :feature:voice:preDebugBuild UP-TO-DATE
+> Task :feature:voice:writeDebugAarMetadata UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :data:generateDebugResValues UP-TO-DATE
+> Task :data:generateDebugResources UP-TO-DATE
+> Task :data:packageDebugResources UP-TO-DATE
+> Task :core:common:generateDebugResValues UP-TO-DATE
+> Task :core:common:generateDebugResources UP-TO-DATE
+> Task :core:common:packageDebugResources UP-TO-DATE
+> Task :core:di:generateDebugResValues UP-TO-DATE
+> Task :core:di:generateDebugResources UP-TO-DATE
+> Task :core:di:packageDebugResources UP-TO-DATE
+> Task :core:theme:generateDebugResValues UP-TO-DATE
+> Task :core:theme:generateDebugResources UP-TO-DATE
+> Task :core:theme:packageDebugResources UP-TO-DATE
+> Task :core:ui:generateDebugResValues UP-TO-DATE
+> Task :core:ui:generateDebugResources UP-TO-DATE
+> Task :core:ui:packageDebugResources UP-TO-DATE
+> Task :data:local:generateDebugResValues UP-TO-DATE
+> Task :data:local:generateDebugResources UP-TO-DATE
+> Task :data:local:packageDebugResources UP-TO-DATE
+> Task :data:repository:generateDebugResValues UP-TO-DATE
+> Task :data:repository:generateDebugResources UP-TO-DATE
+> Task :data:repository:packageDebugResources UP-TO-DATE
+> Task :feature:ai:generateDebugResValues UP-TO-DATE
+> Task :feature:ai:generateDebugResources UP-TO-DATE
+> Task :feature:ai:packageDebugResources UP-TO-DATE
+> Task :feature:drawing:generateDebugResValues UP-TO-DATE
+> Task :feature:drawing:generateDebugResources UP-TO-DATE
+> Task :feature:drawing:packageDebugResources UP-TO-DATE
+> Task :feature:editor:generateDebugResValues UP-TO-DATE
+> Task :feature:editor:generateDebugResources UP-TO-DATE
+> Task :feature:editor:packageDebugResources UP-TO-DATE
+> Task :feature:export:generateDebugResValues UP-TO-DATE
+> Task :feature:export:generateDebugResources UP-TO-DATE
+> Task :feature:export:packageDebugResources UP-TO-DATE
+> Task :feature:home:generateDebugResValues UP-TO-DATE
+> Task :feature:home:generateDebugResources UP-TO-DATE
+> Task :feature:home:packageDebugResources UP-TO-DATE
+> Task :feature:sync:generateDebugResValues UP-TO-DATE
+> Task :feature:sync:generateDebugResources UP-TO-DATE
+> Task :feature:sync:packageDebugResources UP-TO-DATE
+> Task :feature:voice:generateDebugResValues UP-TO-DATE
+> Task :feature:voice:generateDebugResources UP-TO-DATE
+> Task :feature:voice:packageDebugResources UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :data:extractDeepLinksDebug UP-TO-DATE
+> Task :data:processDebugManifest UP-TO-DATE
+> Task :core:common:extractDeepLinksDebug UP-TO-DATE
+> Task :core:common:processDebugManifest UP-TO-DATE
+> Task :core:di:extractDeepLinksDebug UP-TO-DATE
+> Task :core:di:processDebugManifest UP-TO-DATE
+> Task :core:theme:extractDeepLinksDebug UP-TO-DATE
+> Task :core:theme:processDebugManifest UP-TO-DATE
+> Task :core:ui:extractDeepLinksDebug UP-TO-DATE
+> Task :core:ui:processDebugManifest UP-TO-DATE
+> Task :data:local:extractDeepLinksDebug UP-TO-DATE
+> Task :data:local:processDebugManifest UP-TO-DATE
+> Task :data:repository:extractDeepLinksDebug UP-TO-DATE
+> Task :data:repository:processDebugManifest UP-TO-DATE
+> Task :feature:ai:extractDeepLinksDebug UP-TO-DATE
+> Task :feature:ai:processDebugManifest UP-TO-DATE
+> Task :feature:drawing:extractDeepLinksDebug UP-TO-DATE
+> Task :feature:drawing:processDebugManifest UP-TO-DATE
+> Task :feature:editor:extractDeepLinksDebug UP-TO-DATE
+> Task :feature:editor:processDebugManifest UP-TO-DATE
+> Task :feature:export:extractDeepLinksDebug UP-TO-DATE
+> Task :feature:export:processDebugManifest UP-TO-DATE
+> Task :feature:home:extractDeepLinksDebug UP-TO-DATE
+> Task :feature:home:processDebugManifest UP-TO-DATE
+> Task :feature:sync:extractDeepLinksDebug UP-TO-DATE
+> Task :feature:sync:processDebugManifest UP-TO-DATE
+> Task :feature:voice:extractDeepLinksDebug UP-TO-DATE
+> Task :feature:voice:processDebugManifest UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :data:compileDebugLibraryResources UP-TO-DATE
+> Task :data:parseDebugLocalResources UP-TO-DATE
+> Task :data:generateDebugRFile UP-TO-DATE
+> Task :core:common:compileDebugLibraryResources UP-TO-DATE
+> Task :core:common:parseDebugLocalResources UP-TO-DATE
+> Task :core:common:generateDebugRFile UP-TO-DATE
+> Task :core:di:compileDebugLibraryResources UP-TO-DATE
+> Task :core:di:parseDebugLocalResources UP-TO-DATE
+> Task :core:di:generateDebugRFile UP-TO-DATE
+> Task :core:theme:compileDebugLibraryResources UP-TO-DATE
+> Task :core:theme:parseDebugLocalResources UP-TO-DATE
+> Task :core:theme:generateDebugRFile UP-TO-DATE
+> Task :core:ui:compileDebugLibraryResources UP-TO-DATE
+> Task :core:ui:parseDebugLocalResources UP-TO-DATE
+> Task :core:ui:generateDebugRFile UP-TO-DATE
+> Task :data:local:compileDebugLibraryResources UP-TO-DATE
+> Task :data:local:parseDebugLocalResources UP-TO-DATE
+> Task :data:local:generateDebugRFile UP-TO-DATE
+> Task :data:repository:compileDebugLibraryResources UP-TO-DATE
+> Task :data:repository:parseDebugLocalResources UP-TO-DATE
+> Task :data:repository:generateDebugRFile UP-TO-DATE
+> Task :feature:ai:compileDebugLibraryResources UP-TO-DATE
+> Task :feature:ai:parseDebugLocalResources UP-TO-DATE
+> Task :feature:ai:generateDebugRFile UP-TO-DATE
+> Task :feature:drawing:compileDebugLibraryResources UP-TO-DATE
+> Task :feature:drawing:parseDebugLocalResources UP-TO-DATE
+> Task :feature:drawing:generateDebugRFile UP-TO-DATE
+> Task :feature:editor:compileDebugLibraryResources UP-TO-DATE
+> Task :feature:editor:parseDebugLocalResources UP-TO-DATE
+> Task :feature:editor:generateDebugRFile UP-TO-DATE
+> Task :feature:export:compileDebugLibraryResources UP-TO-DATE
+> Task :feature:export:parseDebugLocalResources UP-TO-DATE
+> Task :feature:export:generateDebugRFile UP-TO-DATE
+> Task :feature:home:compileDebugLibraryResources UP-TO-DATE
+> Task :feature:home:parseDebugLocalResources UP-TO-DATE
+> Task :feature:home:generateDebugRFile UP-TO-DATE
+> Task :feature:sync:compileDebugLibraryResources UP-TO-DATE
+> Task :feature:sync:parseDebugLocalResources UP-TO-DATE
+> Task :feature:sync:generateDebugRFile UP-TO-DATE
+> Task :feature:voice:compileDebugLibraryResources UP-TO-DATE
+> Task :feature:voice:parseDebugLocalResources UP-TO-DATE
+> Task :feature:voice:generateDebugRFile UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :data:checkKotlinGradlePluginConfigurationErrors
+> Task :data:local:checkKotlinGradlePluginConfigurationErrors
+> Task :data:local:kspDebugKotlin UP-TO-DATE
+> Task :data:local:compileDebugKotlin UP-TO-DATE
+> Task :data:local:javaPreCompileDebug UP-TO-DATE
+> Task :data:local:compileDebugJavaWithJavac UP-TO-DATE
+> Task :data:local:transformDebugClassesWithAsm UP-TO-DATE
+> Task :data:local:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :data:local:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :data:repository:checkKotlinGradlePluginConfigurationErrors
+> Task :data:repository:kspDebugKotlin UP-TO-DATE
+> Task :data:repository:compileDebugKotlin UP-TO-DATE
+> Task :data:repository:javaPreCompileDebug UP-TO-DATE
+> Task :data:repository:compileDebugJavaWithJavac UP-TO-DATE
+> Task :data:repository:transformDebugClassesWithAsm UP-TO-DATE
+> Task :data:repository:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :data:kspDebugKotlin NO-SOURCE
+> Task :data:compileDebugKotlin NO-SOURCE
+> Task :data:javaPreCompileDebug UP-TO-DATE
+> Task :data:compileDebugJavaWithJavac NO-SOURCE
+> Task :data:repository:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :data:transformDebugClassesWithAsm UP-TO-DATE
+> Task :data:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :core:common:checkKotlinGradlePluginConfigurationErrors
+> Task :core:common:compileDebugKotlin NO-SOURCE
+> Task :core:common:javaPreCompileDebug UP-TO-DATE
+> Task :core:common:compileDebugJavaWithJavac NO-SOURCE
+> Task :core:common:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :data:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :core:di:checkKotlinGradlePluginConfigurationErrors
+> Task :core:di:kspDebugKotlin UP-TO-DATE
+> Task :core:di:compileDebugKotlin UP-TO-DATE
+> Task :core:di:javaPreCompileDebug UP-TO-DATE
+> Task :core:di:compileDebugJavaWithJavac
+> Task :core:theme:checkKotlinGradlePluginConfigurationErrors
+> Task :core:theme:compileDebugKotlin UP-TO-DATE
+> Task :core:theme:javaPreCompileDebug UP-TO-DATE
+> Task :core:theme:compileDebugJavaWithJavac NO-SOURCE
+> Task :core:theme:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :core:ui:checkKotlinGradlePluginConfigurationErrors
+> Task :core:ui:compileDebugKotlin UP-TO-DATE
+> Task :core:ui:javaPreCompileDebug UP-TO-DATE
+> Task :core:ui:compileDebugJavaWithJavac NO-SOURCE
+> Task :core:di:transformDebugClassesWithAsm
+> Task :core:ui:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :feature:ai:checkKotlinGradlePluginConfigurationErrors
+> Task :feature:ai:kspDebugKotlin UP-TO-DATE
+> Task :core:di:bundleLibCompileToJarDebug
+> Task :feature:ai:compileDebugKotlin UP-TO-DATE
+> Task :feature:ai:javaPreCompileDebug UP-TO-DATE
+> Task :feature:ai:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature:ai:transformDebugClassesWithAsm UP-TO-DATE
+> Task :core:theme:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :core:ui:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :feature:drawing:checkKotlinGradlePluginConfigurationErrors
+> Task :feature:ai:bundleLibCompileToJarDebug
+> Task :feature:drawing:javaPreCompileDebug UP-TO-DATE
+> Task :feature:editor:checkKotlinGradlePluginConfigurationErrors
+> Task :feature:editor:kspDebugKotlin UP-TO-DATE
+> Task :feature:editor:javaPreCompileDebug UP-TO-DATE
+> Task :feature:export:checkKotlinGradlePluginConfigurationErrors
+> Task :feature:export:kspDebugKotlin UP-TO-DATE
+> Task :feature:export:javaPreCompileDebug UP-TO-DATE
+> Task :feature:home:checkKotlinGradlePluginConfigurationErrors
+> Task :feature:home:kspDebugKotlin UP-TO-DATE
+> Task :feature:home:javaPreCompileDebug UP-TO-DATE
+> Task :feature:sync:checkKotlinGradlePluginConfigurationErrors
+> Task :feature:sync:kspDebugKotlin UP-TO-DATE
+> Task :feature:sync:javaPreCompileDebug UP-TO-DATE
+> Task :feature:voice:checkKotlinGradlePluginConfigurationErrors
+> Task :feature:voice:javaPreCompileDebug UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:mergeDebugShaders UP-TO-DATE
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :data:mergeDebugShaders UP-TO-DATE
+> Task :data:compileDebugShaders NO-SOURCE
+> Task :data:generateDebugAssets UP-TO-DATE
+> Task :data:packageDebugAssets UP-TO-DATE
+> Task :core:common:mergeDebugShaders UP-TO-DATE
+> Task :core:common:compileDebugShaders NO-SOURCE
+> Task :core:common:generateDebugAssets UP-TO-DATE
+> Task :core:common:packageDebugAssets UP-TO-DATE
+> Task :core:di:mergeDebugShaders UP-TO-DATE
+> Task :core:di:compileDebugShaders NO-SOURCE
+> Task :core:di:generateDebugAssets UP-TO-DATE
+> Task :core:di:packageDebugAssets UP-TO-DATE
+> Task :core:theme:mergeDebugShaders UP-TO-DATE
+> Task :core:theme:compileDebugShaders NO-SOURCE
+> Task :core:theme:generateDebugAssets UP-TO-DATE
+> Task :core:theme:packageDebugAssets UP-TO-DATE
+> Task :core:ui:mergeDebugShaders UP-TO-DATE
+> Task :core:ui:compileDebugShaders NO-SOURCE
+> Task :core:ui:generateDebugAssets UP-TO-DATE
+> Task :core:ui:packageDebugAssets UP-TO-DATE
+> Task :data:local:mergeDebugShaders UP-TO-DATE
+> Task :data:local:compileDebugShaders NO-SOURCE
+> Task :data:local:generateDebugAssets UP-TO-DATE
+> Task :data:local:packageDebugAssets UP-TO-DATE
+> Task :data:repository:mergeDebugShaders UP-TO-DATE
+> Task :data:repository:compileDebugShaders NO-SOURCE
+> Task :data:repository:generateDebugAssets UP-TO-DATE
+> Task :data:repository:packageDebugAssets UP-TO-DATE
+> Task :feature:ai:mergeDebugShaders UP-TO-DATE
+> Task :feature:ai:compileDebugShaders NO-SOURCE
+> Task :feature:ai:generateDebugAssets UP-TO-DATE
+> Task :feature:ai:packageDebugAssets UP-TO-DATE
+> Task :feature:drawing:mergeDebugShaders UP-TO-DATE
+> Task :feature:drawing:compileDebugShaders NO-SOURCE
+> Task :feature:drawing:generateDebugAssets UP-TO-DATE
+> Task :feature:drawing:packageDebugAssets UP-TO-DATE
+> Task :feature:editor:mergeDebugShaders UP-TO-DATE
+> Task :feature:editor:compileDebugShaders NO-SOURCE
+> Task :feature:editor:generateDebugAssets UP-TO-DATE
+> Task :feature:editor:packageDebugAssets UP-TO-DATE
+> Task :feature:export:mergeDebugShaders UP-TO-DATE
+> Task :feature:export:compileDebugShaders NO-SOURCE
+> Task :feature:export:generateDebugAssets UP-TO-DATE
+> Task :feature:export:packageDebugAssets UP-TO-DATE
+> Task :feature:home:mergeDebugShaders UP-TO-DATE
+> Task :feature:home:compileDebugShaders NO-SOURCE
+> Task :feature:home:generateDebugAssets UP-TO-DATE
+> Task :feature:home:packageDebugAssets UP-TO-DATE
+> Task :feature:sync:mergeDebugShaders UP-TO-DATE
+> Task :feature:sync:compileDebugShaders NO-SOURCE
+> Task :feature:sync:generateDebugAssets UP-TO-DATE
+> Task :feature:sync:packageDebugAssets UP-TO-DATE
+> Task :feature:voice:mergeDebugShaders UP-TO-DATE
+> Task :feature:voice:compileDebugShaders NO-SOURCE
+> Task :feature:voice:generateDebugAssets UP-TO-DATE
+> Task :feature:voice:packageDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:compressDebugAssets UP-TO-DATE
+> Task :core:common:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+> Task :core:di:bundleLibRuntimeToJarDebug
+> Task :data:processDebugJavaRes NO-SOURCE
+> Task :core:common:processDebugJavaRes NO-SOURCE
+> Task :feature:ai:bundleLibRuntimeToJarDebug
+> Task :core:di:processDebugJavaRes
+> Task :core:theme:processDebugJavaRes UP-TO-DATE
+> Task :core:ui:processDebugJavaRes UP-TO-DATE
+> Task :data:local:processDebugJavaRes UP-TO-DATE
+> Task :data:repository:processDebugJavaRes UP-TO-DATE
+> Task :feature:ai:processDebugJavaRes
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+> Task :app:mergeExtDexDebug UP-TO-DATE
+> Task :core:common:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :core:ui:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :core:theme:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :core:di:bundleLibRuntimeToDirDebug
+> Task :feature:ai:bundleLibRuntimeToDirDebug
+> Task :data:bundleLibRuntimeToDirDebug
+> Task :data:repository:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :data:local:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :app:mergeDebugJniLibFolders UP-TO-DATE
+> Task :data:mergeDebugJniLibFolders UP-TO-DATE
+> Task :data:mergeDebugNativeLibs NO-SOURCE
+> Task :data:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :core:common:mergeDebugJniLibFolders UP-TO-DATE
+> Task :core:common:mergeDebugNativeLibs NO-SOURCE
+> Task :core:common:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :core:di:mergeDebugJniLibFolders UP-TO-DATE
+> Task :core:di:mergeDebugNativeLibs NO-SOURCE
+> Task :core:di:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :core:theme:mergeDebugJniLibFolders UP-TO-DATE
+> Task :core:theme:mergeDebugNativeLibs NO-SOURCE
+> Task :core:theme:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :core:ui:mergeDebugJniLibFolders UP-TO-DATE
+> Task :core:ui:mergeDebugNativeLibs NO-SOURCE
+> Task :core:ui:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :data:local:mergeDebugJniLibFolders UP-TO-DATE
+> Task :data:local:mergeDebugNativeLibs NO-SOURCE
+> Task :data:local:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :data:repository:mergeDebugJniLibFolders UP-TO-DATE
+> Task :data:repository:mergeDebugNativeLibs NO-SOURCE
+> Task :data:repository:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :feature:ai:mergeDebugJniLibFolders UP-TO-DATE
+> Task :feature:ai:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:ai:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :feature:drawing:mergeDebugJniLibFolders UP-TO-DATE
+> Task :feature:drawing:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:drawing:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :feature:editor:mergeDebugJniLibFolders UP-TO-DATE
+> Task :feature:editor:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:editor:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :feature:export:mergeDebugJniLibFolders UP-TO-DATE
+> Task :feature:export:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:export:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :feature:home:mergeDebugJniLibFolders UP-TO-DATE
+> Task :feature:home:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:home:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :feature:sync:mergeDebugJniLibFolders UP-TO-DATE
+> Task :feature:sync:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:sync:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :feature:voice:mergeDebugJniLibFolders UP-TO-DATE
+> Task :feature:voice:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:voice:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :feature:drawing:kspDebugKotlin
+> Task :app:mergeDebugNativeLibs UP-TO-DATE
+> Task :app:stripDebugDebugSymbols UP-TO-DATE
+> Task :app:validateSigningDebug UP-TO-DATE
+> Task :app:writeDebugAppMetadata UP-TO-DATE
+> Task :app:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :core:preBuild UP-TO-DATE
+> Task :core:preDebugBuild UP-TO-DATE
+> Task :core:mergeDebugJniLibFolders UP-TO-DATE
+> Task :core:mergeDebugNativeLibs NO-SOURCE
+> Task :core:stripDebugDebugSymbols NO-SOURCE
+> Task :core:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :core:checkKotlinGradlePluginConfigurationErrors
+> Task :core:generateDebugResValues UP-TO-DATE
+> Task :core:generateDebugResources UP-TO-DATE
+> Task :core:packageDebugResources UP-TO-DATE
+> Task :core:parseDebugLocalResources UP-TO-DATE
+> Task :core:processDebugManifest UP-TO-DATE
+> Task :core:generateDebugRFile UP-TO-DATE
+> Task :core:compileDebugKotlin NO-SOURCE
+> Task :core:extractDebugAnnotations UP-TO-DATE
+> Task :core:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :core:javaPreCompileDebug UP-TO-DATE
+> Task :core:compileDebugJavaWithJavac NO-SOURCE
+> Task :core:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :core:mergeDebugConsumerProguardFiles UP-TO-DATE
+> Task :core:mergeDebugShaders UP-TO-DATE
+> Task :core:compileDebugShaders NO-SOURCE
+> Task :core:generateDebugAssets UP-TO-DATE
+> Task :core:packageDebugAssets UP-TO-DATE
+> Task :core:prepareDebugArtProfile UP-TO-DATE
+> Task :core:prepareLintJarForPublish UP-TO-DATE
+> Task :core:processDebugJavaRes NO-SOURCE
+> Task :core:mergeDebugJavaResource UP-TO-DATE
+> Task :core:syncDebugLibJars UP-TO-DATE
+> Task :core:writeDebugAarMetadata UP-TO-DATE
+> Task :core:bundleDebugAar UP-TO-DATE
+> Task :core:assembleDebug UP-TO-DATE
+> Task :data:stripDebugDebugSymbols NO-SOURCE
+> Task :data:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :data:extractDebugAnnotations UP-TO-DATE
+> Task :data:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :data:mergeDebugGeneratedProguardFiles
+
+> Task :data:mergeDebugConsumerProguardFiles
+Supplied consumer proguard configuration does not exist: C:\Users\Zuck\Desktop\SYSTEM PROJECTS\PERSONAL\Zelium\data\consumer-rules.pro
+
+> Task :data:prepareDebugArtProfile UP-TO-DATE
+> Task :data:prepareLintJarForPublish UP-TO-DATE
+> Task :data:mergeDebugJavaResource UP-TO-DATE
+> Task :feature:voice:kspDebugKotlin
+> Task :data:syncDebugLibJars
+> Task :data:bundleDebugAar
+> Task :data:assembleDebug
+> Task :core:common:stripDebugDebugSymbols NO-SOURCE
+> Task :core:common:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :core:common:extractDebugAnnotations UP-TO-DATE
+> Task :core:common:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :core:common:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :core:common:mergeDebugConsumerProguardFiles UP-TO-DATE
+> Task :core:common:prepareDebugArtProfile UP-TO-DATE
+> Task :core:common:prepareLintJarForPublish UP-TO-DATE
+> Task :core:common:mergeDebugJavaResource UP-TO-DATE
+> Task :core:common:syncDebugLibJars UP-TO-DATE
+> Task :core:common:bundleDebugAar UP-TO-DATE
+> Task :core:common:assembleDebug UP-TO-DATE
+> Task :core:di:stripDebugDebugSymbols NO-SOURCE
+> Task :core:di:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :core:di:extractDebugAnnotations
+> Task :core:di:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :core:di:mergeDebugGeneratedProguardFiles
+
+> Task :core:di:mergeDebugConsumerProguardFiles
+Supplied consumer proguard configuration does not exist: C:\Users\Zuck\Desktop\SYSTEM PROJECTS\PERSONAL\Zelium\core\di\consumer-rules.pro
+
+> Task :core:di:prepareDebugArtProfile UP-TO-DATE
+> Task :core:di:prepareLintJarForPublish UP-TO-DATE
+> Task :core:theme:stripDebugDebugSymbols NO-SOURCE
+> Task :core:theme:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :core:theme:extractDebugAnnotations UP-TO-DATE
+> Task :core:theme:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :core:theme:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :core:theme:mergeDebugConsumerProguardFiles UP-TO-DATE
+> Task :core:theme:prepareDebugArtProfile UP-TO-DATE
+> Task :core:theme:prepareLintJarForPublish UP-TO-DATE
+> Task :core:theme:mergeDebugJavaResource UP-TO-DATE
+> Task :core:theme:syncDebugLibJars UP-TO-DATE
+> Task :core:theme:bundleDebugAar UP-TO-DATE
+> Task :core:theme:assembleDebug UP-TO-DATE
+> Task :core:ui:stripDebugDebugSymbols NO-SOURCE
+> Task :core:ui:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :core:ui:extractDebugAnnotations UP-TO-DATE
+> Task :core:ui:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :core:ui:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :core:ui:mergeDebugConsumerProguardFiles UP-TO-DATE
+> Task :core:ui:prepareDebugArtProfile UP-TO-DATE
+> Task :core:ui:prepareLintJarForPublish UP-TO-DATE
+> Task :core:ui:mergeDebugJavaResource UP-TO-DATE
+> Task :core:ui:syncDebugLibJars UP-TO-DATE
+> Task :core:ui:bundleDebugAar UP-TO-DATE
+> Task :core:ui:assembleDebug UP-TO-DATE
+> Task :data:local:stripDebugDebugSymbols NO-SOURCE
+> Task :data:local:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :data:local:extractDebugAnnotations UP-TO-DATE
+> Task :data:local:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :data:local:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :data:local:mergeDebugConsumerProguardFiles UP-TO-DATE
+> Task :data:local:prepareDebugArtProfile UP-TO-DATE
+> Task :data:local:prepareLintJarForPublish UP-TO-DATE
+> Task :data:local:mergeDebugJavaResource UP-TO-DATE
+> Task :data:local:syncDebugLibJars UP-TO-DATE
+> Task :data:local:bundleDebugAar UP-TO-DATE
+> Task :data:local:assembleDebug UP-TO-DATE
+> Task :data:repository:stripDebugDebugSymbols NO-SOURCE
+> Task :data:repository:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :data:repository:extractDebugAnnotations UP-TO-DATE
+> Task :data:repository:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :data:repository:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :data:repository:mergeDebugConsumerProguardFiles UP-TO-DATE
+> Task :data:repository:prepareDebugArtProfile UP-TO-DATE
+> Task :data:repository:prepareLintJarForPublish UP-TO-DATE
+> Task :data:repository:mergeDebugJavaResource UP-TO-DATE
+> Task :data:repository:syncDebugLibJars UP-TO-DATE
+> Task :data:repository:bundleDebugAar UP-TO-DATE
+> Task :data:repository:assembleDebug UP-TO-DATE
+> Task :feature:ai:stripDebugDebugSymbols NO-SOURCE
+> Task :feature:ai:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :feature:ai:extractDebugAnnotations
+> Task :feature:ai:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :feature:ai:mergeDebugGeneratedProguardFiles
+
+> Task :feature:ai:mergeDebugConsumerProguardFiles
+Supplied consumer proguard configuration does not exist: C:\Users\Zuck\Desktop\SYSTEM PROJECTS\PERSONAL\Zelium\feature\ai\consumer-rules.pro
+
+> Task :feature:ai:prepareDebugArtProfile UP-TO-DATE
+> Task :feature:ai:prepareLintJarForPublish UP-TO-DATE
+> Task :feature:drawing:stripDebugDebugSymbols NO-SOURCE
+> Task :core:di:mergeDebugJavaResource
+> Task :feature:ai:mergeDebugJavaResource
+> Task :feature:drawing:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :core:di:syncDebugLibJars
+> Task :core:di:bundleDebugAar
+> Task :core:di:assembleDebug
+> Task :feature:ai:syncDebugLibJars
+> Task :feature:ai:bundleDebugAar
+> Task :feature:ai:assembleDebug
+> Task :feature:drawing:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :feature:drawing:prepareDebugArtProfile UP-TO-DATE
+> Task :feature:drawing:prepareLintJarForPublish UP-TO-DATE
+> Task :feature:editor:stripDebugDebugSymbols NO-SOURCE
+> Task :feature:editor:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :feature:editor:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :feature:editor:prepareDebugArtProfile UP-TO-DATE
+> Task :feature:editor:prepareLintJarForPublish UP-TO-DATE
+> Task :feature:export:stripDebugDebugSymbols NO-SOURCE
+> Task :feature:export:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :feature:export:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :feature:export:prepareDebugArtProfile UP-TO-DATE
+> Task :feature:export:prepareLintJarForPublish UP-TO-DATE
+> Task :feature:home:stripDebugDebugSymbols NO-SOURCE
+> Task :feature:home:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :feature:home:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :feature:home:prepareDebugArtProfile UP-TO-DATE
+> Task :feature:home:prepareLintJarForPublish UP-TO-DATE
+> Task :feature:sync:stripDebugDebugSymbols NO-SOURCE
+> Task :feature:sync:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :feature:sync:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :feature:sync:prepareDebugArtProfile UP-TO-DATE
+> Task :feature:sync:prepareLintJarForPublish UP-TO-DATE
+> Task :feature:voice:stripDebugDebugSymbols NO-SOURCE
+> Task :feature:voice:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :feature:voice:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :feature:voice:prepareDebugArtProfile UP-TO-DATE
+> Task :feature:voice:prepareLintJarForPublish UP-TO-DATE
+
+> Task :feature:export:compileDebugKotlin
+w: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/export/src/main/java/com/zelium/feature/export/ExportFeature.kt:8:21 Parameter 'pageId' is never used
+w: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/export/src/main/java/com/zelium/feature/export/ExportFeature.kt:12:22 Parameter 'pageId' is never used
+w: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/export/src/main/java/com/zelium/feature/export/ExportFeature.kt:16:26 Parameter 'pageId' is never used
+w: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/export/src/main/java/com/zelium/feature/export/ExportFeature.kt:20:22 Parameter 'pageId' is never used
+
+> Task :feature:export:compileDebugJavaWithJavac NO-SOURCE
+
+> Task :feature:sync:compileDebugKotlin
+w: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/sync/src/main/java/com/zelium/feature/sync/SyncFeature.kt:13:18 Parameter 'pageId' is never used
+w: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/sync/src/main/java/com/zelium/feature/sync/SyncFeature.kt:17:28 Parameter 'localVersion' is never used
+w: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/sync/src/main/java/com/zelium/feature/sync/SyncFeature.kt:17:47 Parameter 'remoteVersion' is never used
+
+> Task :feature:export:processDebugJavaRes
+> Task :feature:export:transformDebugClassesWithAsm
+> Task :feature:voice:compileDebugKotlin
+> Task :feature:export:extractDebugAnnotations
+> Task :feature:sync:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature:export:bundleLibCompileToJarDebug
+> Task :feature:voice:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature:sync:transformDebugClassesWithAsm
+> Task :feature:drawing:compileDebugKotlin
+
+> Task :feature:home:compileDebugKotlin FAILED
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/home/src/main/java/com/zelium/feature/home/presentation/screen/HomeScreen.kt:21:47 Unresolved reference: NotificationsNone
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/home/src/main/java/com/zelium/feature/home/presentation/screen/HomeScreen.kt:37:17 Unresolved reference: hilt
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/home/src/main/java/com/zelium/feature/home/presentation/screen/HomeScreen.kt:38:8 Unresolved reference: coil
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/home/src/main/java/com/zelium/feature/home/presentation/screen/HomeScreen.kt:56:32 Unresolved reference: hiltViewModel
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/home/src/main/java/com/zelium/feature/home/presentation/screen/HomeScreen.kt:251:52 Unresolved reference: NotificationsNone
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/home/src/main/java/com/zelium/feature/home/presentation/screen/HomeScreen.kt:279:17 Unresolved reference: AsyncImage
+
+> Task :feature:voice:transformDebugClassesWithAsm
+
+> Task :feature:editor:compileDebugKotlin FAILED
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:72:17 Unresolved reference: hilt
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:99:34 Unresolved reference: hiltViewModel
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:281:9 'when' expression must be exhaustive, add necessary 'HANDWRITING', 'VOICE', 'PDF' branches or 'else' branch instead
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:328:29 Unresolved reference: weight
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:350:29 Unresolved reference: weight
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:362:18 Unresolved reference: weight
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:379:18 Unresolved reference: weight
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:396:18 Unresolved reference: weight
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:423:18 Unresolved reference: weight
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:442:14 Unresolved reference: weight
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:452:21 Unresolved reference: weight
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:481:18 Unresolved reference: weight
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:517:14 Unresolved reference: weight
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:541:14 Unresolved reference: weight
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:557:14 Unresolved reference: weight
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:582:14 Unresolved reference: weight
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:598:14 Unresolved reference: weight
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:613:14 Unresolved reference: weight
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:628:14 Unresolved reference: weight
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:643:14 Unresolved reference: weight
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:656:21 Unresolved reference: weight
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:677:14 Unresolved reference: weight
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:694:14 Unresolved reference: weight
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:714:14 Unresolved reference: weight
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:727:14 Unresolved reference: weight
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:742:14 Unresolved reference: weight
+e: file:///C:/Users/Zuck/Desktop/SYSTEM%20PROJECTS/PERSONAL/Zelium/feature/editor/src/main/java/com/zelium/feature/editor/screen/EditorScreen.kt:754:14 Unresolved reference: weight
+
+FAILURE: Build completed with 2 failures.
+
+1: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':feature:home:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+2: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':feature:editor:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+BUILD FAILED in 39s
+417 actionable tasks: 58 executed, 359 up-to-date

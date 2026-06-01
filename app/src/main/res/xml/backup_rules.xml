@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!--
+    Backup scheme file for Android. Defines what files are backed up and restored
+    when using BackupManager APIs.
+    -->
+    <include domain="sharedpref" path="." />
+    <include domain="database" path="." />
+    <include domain="file" path="app_data" />
+</full-backup-content>

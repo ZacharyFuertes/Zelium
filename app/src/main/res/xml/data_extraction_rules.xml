@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <!--
+    Sample data extraction rules file for Android 12+ devices.
+    Device properties to be backed up are defined here.
+    -->
+    <domain-configs>
+        <!-- Files in the app's databases directory -->
+        <domain name="database" />
+        <!-- Files in the app's shared_prefs directory -->
+        <domain name="sharedpref" />
+        <!-- Files in the cache directory -->
+        <domain name="cache" />
+        <!-- External files directory -->
+        <domain name="external" />
+    </domain-configs>
+</data-extraction-rules>

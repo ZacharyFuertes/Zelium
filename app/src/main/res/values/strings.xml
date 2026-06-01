@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zelium</string>
+    
+    <!-- Navigation Labels -->
+    <string name="label_home">Home</string>
+    <string name="label_all_pages">All Pages</string>
+    <string name="label_favorites">Favorites</string>
+    <string name="label_archived">Archived</string>
+    <string name="label_trash">Trash</string>
+    <string name="label_settings">Settings</string>
+    
+    <!-- Common Actions -->
+    <string name="action_create">Create</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_archive">Archive</string>
+    <string name="action_restore">Restore</string>
+    <string name="action_favorite">Add to Favorites</string>
+    <string name="action_unfavorite">Remove from Favorites</string>
+    <string name="action_share">Share</string>
+    <string name="action_export">Export</string>
+    <string name="action_search">Search</string>
+    <string name="action_back">Back</string>
+    
+    <!-- Block Types -->
+    <string name="block_type_text">Text</string>
+    <string name="block_type_heading">Heading</string>
+    <string name="block_type_bullet">Bullet</string>
+    <string name="block_type_numbered">Numbered</string>
+    <string name="block_type_todo">To Do</string>
+    <string name="block_type_toggle">Toggle</string>
+    <string name="block_type_code">Code</string>
+    <string name="block_type_image">Image</string>
+    <string name="block_type_video">Video</string>
+    <string name="block_type_table">Table</string>
+    <string name="block_type_divider">Divider</string>
+    <string name="block_type_callout">Callout</string>
+    <string name="block_type_quote">Quote</string>
+    <string name="block_type_diagram">Diagram</string>
+    <string name="block_type_chart">Chart</string>
+    <string name="block_type_handwriting">Handwriting</string>
+    <string name="block_type_voice">Voice</string>
+    
+    <!-- Errors & Messages -->
+    <string name="error_generic">Something went wrong</string>
+    <string name="error_page_not_found">Page not found</string>
+    <string name="error_sync_failed">Sync failed</string>
+    <string name="message_page_created">Page created</string>
+    <string name="message_page_deleted">Page deleted</string>
+    <string name="message_exported">Page exported successfully</string>
+    
+    <!-- Permissions -->
+    <string name="permission_microphone">Microphone</string>
+    <string name="permission_camera">Camera</string>
+    <string name="permission_storage">Storage</string>
+</resources>
