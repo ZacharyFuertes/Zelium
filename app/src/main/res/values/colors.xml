@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="zelium_yellow">#FFD000</color>
+    <color name="background_beige">#E8E4DC</color>
+    <color name="note_yellow">#FFFF00</color>
+    <color name="note_pink">#EE82EE</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="stroke_gray">#BDBDBD</color>
+    <color name="green_doc">#4CAF50</color>
 </resources>
